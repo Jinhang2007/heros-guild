@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER"
+      fillWidth="false"
+      spacing="8.0"
+      prefHeight="600.0"
+      prefWidth="800.0"
+      stylesheets="@setup.css"
+      xmlns="http://javafx.com/javafx/25"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="seng201.team0.gui.MainGameController">
+
+    <padding>
+        <Insets top="15.0" right="20.0" bottom="15.0" left="20.0" />
+    </padding>
+
+    <children>
+        <Label text="Hero Guild Main Screen" styleClass="title-label" />
+
+        <Label fx:id="guildNameLabel" text="Guild:" />
+        <Label fx:id="difficultyLabel" text="Difficulty:" />
+        <Label fx:id="goldLabel" text="Gold:" />
+        <Label fx:id="roundLabel" text="Round:" />
+        <Label fx:id="partyPayLabel" text="Party Pay:" />
+        <Label fx:id="remainingExpeditionsLabel" text="Remaining Expeditions:" />
+
+        <Label text="Main Party" styleClass="section-label" />
+        <ListView fx:id="partyListView"
+                  prefHeight="90.0"
+                  minHeight="90.0"
+                  prefWidth="420.0"
+                  maxWidth="420.0" />
+
+        <Label text="Inventory" styleClass="section-label" />
+        <ListView fx:id="inventoryListView"
+                  prefHeight="80.0"
+                  minHeight="80.0"
+                  prefWidth="420.0"
+                  maxWidth="420.0" />
+
+        <Button fx:id="guildOverviewButton"
+                text="Guild Overview"
+                onAction="#onOpenGuildOverview" />
+
+        <Button text="Guild Hall"
+                onAction="#onOpenGuildHall" />
+
+        <Button fx:id="marketButton"
+                text="Market"
+                onAction="#onOpenMarket" />
+
+        <Button fx:id="chooseExpeditionButton"
+                text="Choose Expedition"
+                onAction="#onChooseExpedition" />
+
+        <Label fx:id="messageLabel"
+               text=""
+               styleClass="message-label" />
+    </children>
+</VBox>

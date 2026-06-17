@@ -1,0 +1,7 @@
+.idea/ out/ build/ .gradle/ *.class .DS_Store
+.gradle/
+.idea/
+build/
+.DS_Store
+*.class
+out/

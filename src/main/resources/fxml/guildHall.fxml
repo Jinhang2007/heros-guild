@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER"
+      fillWidth="false"
+      spacing="9.0"
+      prefHeight="550.0"
+      prefWidth="700.0"
+      stylesheets="@setup.css"
+      xmlns="http://javafx.com/javafx/25"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="seng201.team0.gui.GuildHallController">
+
+    <padding>
+        <Insets top="18.0" right="20.0" bottom="18.0" left="20.0" />
+    </padding>
+
+    <children>
+        <Label text="Guild Hall" styleClass="title-label" />
+
+        <Label fx:id="goldLabel" text="Gold:" />
+
+        <Label text="Adventurers Available for Hire" styleClass="section-label" />
+
+        <ListView fx:id="hireableListView"
+                  prefHeight="170.0"
+                  minHeight="170.0"
+                  prefWidth="430.0"
+                  maxWidth="430.0"
+                  onMouseClicked="#onAdventurerSelected" />
+
+        <Label fx:id="adventurerInfoLabel"
+               text="Select an adventurer to see details."
+               wrapText="true"
+               prefWidth="430.0"
+               maxWidth="430.0"
+               prefHeight="95.0"
+               minHeight="95.0"
+               styleClass="info-label" />
+
+        <Button fx:id="hireButton"
+                text="Hire Adventurer"
+                disable="true"
+                onAction="#onHireAdventurer" />
+
+        <Button fx:id="backButton"
+                text="Back to Main Screen"
+                onAction="#onBackToMain" />
+
+        <Label fx:id="messageLabel"
+               text=""
+               wrapText="true"
+               prefWidth="430.0"
+               maxWidth="430.0"
+               styleClass="message-label" />
+    </children>
+</VBox>
